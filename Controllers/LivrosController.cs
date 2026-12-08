@@ -69,7 +69,7 @@ namespace Chapter.WebApi.Controllers
         public IActionResult BuscarPorId(int id)
         {
             // Busca o livro por id no banco
-            Livro livro = _livroRepository.BuscarPorId(id);
+            Livro? livro = _livroRepository.BuscarPorId(id);
 
             // Se o livro não for encontrado, retorna um status
             // de não encontrado, 404 (NotFound).

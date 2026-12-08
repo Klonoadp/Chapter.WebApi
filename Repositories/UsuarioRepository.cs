@@ -22,7 +22,7 @@ namespace Chapter.WebApi.Repositories
         /// <param name="email">E-mail do usuário</param>
         /// <param name="senha">Senha do usuário</param>
         /// <returns>Um objeto do tipo Usuario que foi buscado</returns>
-        public Usuario Login(string email, string senha)
+        public Usuario? Login(string email, string senha)
         {
             // SELECT * FROM Usuarios
             // WHERE Email = @email AND Senha = @senha

@@ -55,7 +55,7 @@ namespace Chapter.WebApi.Controllers
         public IActionResult Post(Usuario login)
         {
             // Busca o usuário pelo e-mail e senha
-            Usuario usuarioBuscado =
+            Usuario? usuarioBuscado =
                 _usuarioRepository.Login(login.Email, login.Senha);
 
             // Caso não encontre nenhum usuário

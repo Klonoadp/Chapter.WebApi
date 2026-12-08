@@ -40,7 +40,7 @@ namespace Chapter.WebApi.Repositories
         }
 
         // Busca as informações de um livro por id
-        public Livro BuscarPorId(int id)
+        public Livro? BuscarPorId(int id)
         {
             // SELECT Id, Titulo, QuantidadePaginas, Disponivel
             // FROM Livros WHERE Id = $idRecebido;
@@ -52,7 +52,7 @@ namespace Chapter.WebApi.Repositories
         public bool Atualizar(int id, Livro livro)
         {
             // Busca o livro pelo ID
-            Livro livroBuscado = _context.Livros.Find(id);
+            Livro? livroBuscado = _context.Livros.Find(id);
 
             // Verifica se o livro existe
             if (livroBuscado == null)
